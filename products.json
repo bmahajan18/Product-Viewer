@@ -1,0 +1,15 @@
+[
+    {
+      "name": "iPhone 16",
+      "price": 75000,
+      "image": "/images/iphone16.jpg",
+      "description": "The latest Apple iPhone 16 with A18 Bionic chip."
+    },
+    {
+      "name": "Samsung Galaxy S25",
+      "price": 85000,
+      "image": "/images/galaxys25.jpg",
+      "description": "Samsung's flagship Galaxy S25 with stunning display."
+    }
+  ]
+  
